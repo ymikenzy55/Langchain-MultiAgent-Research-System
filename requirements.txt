@@ -1,0 +1,17 @@
+langchain
+langchain-community
+langchain-core
+langchain-groq
+
+# Tavily Search Tool
+tavily-python
+
+# Web scraping
+beautifulsoup4
+readability-lxml
+trafilatura
+requests
+lxml
+
+# Env
+python-dotenv
