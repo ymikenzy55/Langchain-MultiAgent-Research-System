@@ -1,3 +1,15 @@
+---
+title: Research Agent API
+emoji: 🔬
+colorFrom: green
+colorTo: white
+sdk: gradio
+sdk_version: "4.44.0"
+python_version: "3.11"
+app_file: app.py
+pinned: false
+---
+
 # Langchain MultiAgent Research System
 
 An AI-powered research automation system that uses a pipeline of four specialized agents to search the web, scrape content, write structured reports, and critically evaluate them — all from a single topic input.
