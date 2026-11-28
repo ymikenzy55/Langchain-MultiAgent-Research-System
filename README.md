@@ -2,7 +2,7 @@
 title: Research Agent API
 emoji: 🔬
 colorFrom: green
-colorTo: white
+colorTo: gray
 sdk: gradio
 sdk_version: "4.44.0"
 python_version: "3.11"
