@@ -1,24 +1,23 @@
 # Core LLM + LangChain ecosystem
-langchain
-langchain-core
-langchain-community
-langchain-groq
-langchain-openai
+langchain==0.3.25
+langchain-core==0.3.58
+langchain-community==0.3.24
+langchain-groq==0.3.2
+langchain-openai==0.3.16
 
 # Tavily Search Tool
-tavily-python
+tavily-python==0.5.1
 
 # Environment variables
-python-dotenv
+python-dotenv==1.1.0
 
-# Web scrapping
-beautifulsoup4
-readability-lxml
-trafilatura
-requests
-lxml
+# Web scraping
+beautifulsoup4==4.13.4
+readability-lxml==0.8.1
+trafilatura==2.0.0
+requests==2.32.3
+lxml==5.4.0
 
 # API
-fastapi
-uvicorn[standard]
-gradio
+fastapi==0.115.12
+uvicorn[standard]==0.34.2
