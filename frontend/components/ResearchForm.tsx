@@ -23,7 +23,9 @@ export default function ResearchForm({ onResearchStart }: ResearchFormProps) {
     setError('');
 
     try {
-      const response = await fetch('http://localhost:5000/api/research', {
+      const API_URL = process.env.NEXT_PUBLIC_API_URL || 'http://localhost:5000';
+
+      const response = await fetch(`${API_URL}/api/research`, {
         method: 'POST',
         headers: {
           'Content-Type': 'application/json',
