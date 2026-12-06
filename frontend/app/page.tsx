@@ -4,6 +4,8 @@ import { useState } from 'react';
 import ResearchForm from '@/components/ResearchForm';
 import ResearchResults from '@/components/ResearchResults';
 
+export const dynamic = 'force-dynamic';
+
 export default function Home() {
   const [researchId, setResearchId] = useState<string | null>(null);
   const [topic, setTopic] = useState<string>('');
