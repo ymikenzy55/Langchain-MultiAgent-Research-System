@@ -16,5 +16,10 @@ lxml
 # Env
 python-dotenv
 
+# API
+fastapi
+uvicorn[standard]
+pydantic
+
 # logging / debugging 
 rich
