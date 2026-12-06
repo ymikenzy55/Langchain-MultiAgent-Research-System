@@ -1,7 +1,6 @@
 'use client';
 
 import { useState, useEffect, useRef } from 'react';
-import { getApiUrl } from '@/lib/config';
 import {
   SearchIcon,
   DocumentIcon,
@@ -57,9 +56,7 @@ export default function ResearchResults({ researchId, topic, onReset }: Research
   useEffect(() => {
     const pollResearch = async () => {
       try {
-        const API_URL = getApiUrl();
-
-        const response = await fetch(`${API_URL}/api/research/${researchId}`);
+        const response = await fetch(`/api/research/${researchId}`);
 
         if (response.status === 404) {
           setSessionExpired(true);
