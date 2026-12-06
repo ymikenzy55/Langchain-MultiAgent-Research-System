@@ -1,15 +1,3 @@
 {
-  "env": {
-    "NEXT_TURBOPACK": "0"
-  },
-  "build": {
-    "env": {
-      "NEXT_TURBOPACK": "0"
-    }
-  },
-  "functions": {
-    "frontend/app/page.tsx": {
-      "runtime": "edge"
-    }
-  }
+  "buildCommand": "TURBOPACK=0 npm run build"
 }
