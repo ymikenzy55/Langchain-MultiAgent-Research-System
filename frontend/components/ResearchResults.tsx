@@ -178,14 +178,14 @@ export default function ResearchResults({ researchId, topic, onReset }: Research
         <div className={`w-7 h-7 sm:w-8 sm:h-8 rounded-full flex items-center justify-center font-bold text-[10px] sm:text-xs shadow-sm transition-all duration-300 relative`}>
           {isComplete ? (
             <>
-              <SuccessIcon size={10} size={14} className="text-white" />
+              <SuccessIcon size={14} className="text-white" />
               <span className="absolute inset-0 flex items-center justify-center text-[9px] sm:text-xs font-bold opacity-50">
                 {index + 1}
               </span>
             </>
           ) : isActive ? (
             <>
-              <SpinnerIcon size={10} size={14} className="text-indigo-600 animate-spin" />
+              <SpinnerIcon size={14} className="text-indigo-600 animate-spin" />
               <span className="absolute inset-0 flex items-center justify-center text-[9px] sm:text-xs font-bold opacity-50">
                 {index + 1}
               </span>
@@ -230,7 +230,7 @@ export default function ResearchResults({ researchId, topic, onReset }: Research
         {sessionExpired && (
           <div className="bg-amber-50 border border-amber-200 rounded-xl p-4 sm:p-8 text-center">
             <div className="bg-amber-100 rounded-full p-3 sm:p-4 inline-flex items-center justify-center mb-3 sm:mb-4">
-              <SourcesIcon size={24} size={32} className="text-amber-600" />
+              <SourcesIcon size={32} className="text-amber-600" />
             </div>
             <h3 className="text-lg sm:text-xl font-bold text-amber-900 mb-2">Research Session Expired</h3>
             <p className="text-sm text-amber-700 mb-4 sm:mb-6">
@@ -325,7 +325,7 @@ export default function ResearchResults({ researchId, topic, onReset }: Research
                   ) : (
                     <div className="text-center py-6 sm:py-12">
                       <div className="bg-green-100 rounded-full p-3 sm:p-4 inline-flex items-center justify-center mb-4 sm:mb-4">
-                        <SuccessIcon size={24} size={32} className="text-green-600" />
+                        <SuccessIcon size={32} className="text-green-600" />
                       </div>
                       <h3 className="text-xl sm:text-2xl font-bold text-gray-900 mb-2">Research Complete!</h3>
                       <p className="text-sm sm:text-base text-gray-600 mb-4 sm:mb-6">All agents have finished processing your request</p>
@@ -344,7 +344,7 @@ export default function ResearchResults({ researchId, topic, onReset }: Research
                 <div className="prose prose-base sm:prose-lg max-w-none">
                   <div className="bg-gradient-to-r from-indigo-50 to-blue-50 rounded-xl p-4 sm:p-8">
                     <div className="flex items-center gap-2 sm:gap-3 mb-4 sm:mb-6">
-                      <ReportIcon size={24} size={32} className="text-indigo-600" />
+                      <ReportIcon size={32} className="text-indigo-600" />
                       <h3 className="text-xl sm:text-2xl font-bold text-gray-900 m-0">Research Report</h3>
                     </div>
                     <div className="text-sm sm:text-base text-gray-800 space-y-3 sm:space-y-4">
@@ -358,7 +358,7 @@ export default function ResearchResults({ researchId, topic, onReset }: Research
                 <div className="prose prose-base sm:prose-lg max-w-none">
                   <div className="bg-purple-50 rounded-xl p-4 sm:p-8">
                     <div className="flex items-center gap-2 sm:gap-3 mb-4 sm:mb-6">
-                      <ReviewIcon size={24} size={32} className="text-purple-600" />
+                      <ReviewIcon size={32} className="text-purple-600" />
                       <h3 className="text-xl sm:text-2xl font-bold text-gray-900 m-0">Quality Review</h3>
                     </div>
                     <div className="text-sm sm:text-base text-gray-800 space-y-3 sm:space-y-4">
@@ -372,7 +372,7 @@ export default function ResearchResults({ researchId, topic, onReset }: Research
                 <div className="space-y-4 sm:space-y-6">
                   <div className="bg-green-50 rounded-xl p-4 sm:p-6">
                     <div className="flex items-center gap-2 sm:gap-3 mb-3 sm:mb-4">
-                      <SourcesIcon size={24} size={32} className="text-green-600" />
+                      <SourcesIcon size={32} className="text-green-600" />
                       <h3 className="text-lg sm:text-xl font-bold text-gray-900">Search Results</h3>
                     </div>
                     <div className="text-xs sm:text-sm text-gray-700 space-y-2 sm:space-y-2 max-h-64 sm:max-h-96 overflow-y-auto">
@@ -382,7 +382,7 @@ export default function ResearchResults({ researchId, topic, onReset }: Research
 
                   <div className="bg-blue-50 rounded-xl p-4 sm:p-6">
                     <div className="flex items-center gap-2 sm:gap-3 mb-3 sm:mb-4">
-                      <DocumentIcon size={24} size={32} className="text-blue-600" />
+                      <DocumentIcon size={32} className="text-blue-600" />
                       <h3 className="text-lg sm:text-xl font-bold text-gray-900">Extracted Content</h3>
                     </div>
                     <div className="text-xs sm:text-sm text-gray-700 space-y-2 sm:space-y-2 max-h-64 sm:max-h-96 overflow-y-auto">
