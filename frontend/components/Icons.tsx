@@ -2,9 +2,9 @@ import { SVGProps } from 'react';
 
 type IconProps = SVGProps<SVGSVGElement> & { size?: number };
 
-const Icon = ({ size = 20, ...props }: IconProps, path: React.ReactNode) => (
+export const Icon = ({ size = 20, ...props }: IconProps) => (
   <svg width={size} height={size} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" {...props}>
-    {path}
+    {props.children}
   </svg>
 );
 
