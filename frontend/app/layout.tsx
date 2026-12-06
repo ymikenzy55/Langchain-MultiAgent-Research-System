@@ -9,6 +9,8 @@ export const metadata: Metadata = {
   description: 'Multi-agent research system powered by LangChain',
 };
 
+export const dynamic = 'force-dynamic';
+
 export default function RootLayout({
   children,
 }: {
