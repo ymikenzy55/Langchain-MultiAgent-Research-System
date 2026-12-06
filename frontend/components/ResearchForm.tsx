@@ -1,6 +1,7 @@
 'use client';
 
 import { useState } from 'react';
+import { getApiUrl } from '@/lib/config';
 
 interface ResearchFormProps {
   onResearchStart: (id: string, topic: string) => void;
@@ -23,7 +24,7 @@ export default function ResearchForm({ onResearchStart }: ResearchFormProps) {
     setError('');
 
     try {
-      const API_URL = process.env.NEXT_PUBLIC_API_URL || 'http://localhost:5000';
+      const API_URL = getApiUrl();
 
       const response = await fetch(`${API_URL}/api/research`, {
         method: 'POST',
